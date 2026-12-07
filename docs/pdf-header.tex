@@ -1,0 +1,23 @@
+\usepackage{xcolor}
+\definecolor{NPTELNavy}{HTML}{16324F}
+\definecolor{NPTELTeal}{HTML}{0F766E}
+\definecolor{NPTELGray}{HTML}{56616B}
+\usepackage{fancyhdr}
+\setlength{\headheight}{16pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{NPTELNavy}NPTEL LLM \textbar\ Independent Study Notes}
+\fancyhead[R]{\small\color{NPTELGray}Ishaan Shrivastava}
+\fancyfoot[L]{\scriptsize\color{NPTELGray}Independent resource; not official NPTEL material}
+\fancyfoot[R]{\small\color{NPTELNavy}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{NPTELNavy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{NPTELTeal}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{NPTELNavy}}{\thesubsubsection}{0.7em}{}
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,fontsize=\small}
+\AtBeginDocument{\hypersetup{colorlinks=true, linkcolor=NPTELTeal, urlcolor=NPTELTeal, citecolor=NPTELNavy}}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}

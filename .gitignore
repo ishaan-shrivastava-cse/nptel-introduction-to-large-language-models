@@ -1,0 +1,26 @@
+# Private author-review material and raw sources: never commit
+*-PRIVATE/
+_private/
+author-review/
+Study Material/
+Study_Material*/
+*.zip
+
+# Course assessment files (must never be published)
+Week_*.pdf
+*Assignment*
+*Source.txt
+03_LLM_*.pdf
+
+# Personal / identity files
+certificate*
+*qr-code*
+*QR*
+*.env
+
+# Build and OS files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/

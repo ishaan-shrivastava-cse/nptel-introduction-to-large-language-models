@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="610" viewBox="0 0 1440 610" role="img" aria-labelledby="title desc">
+  <title id="title">NPTEL LLM two to three day revision kit</title>
+  <desc id="desc">Three-day revision route: foundations, Transformers and prompting, then knowledge graphs, PEFT, temporal KGs and responsible LLMs. The author's personal result was 85 percent and Top 2 percent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f9ff"/><stop offset="1" stop-color="#f3fbf7"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#142b4a"/><stop offset="1" stop-color="#244a70"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#16324f" flood-opacity=".10"/></filter>
+  </defs>
+  <rect width="1440" height="610" rx="28" fill="url(#bg)"/>
+  <text x="72" y="78" fill="#17324d" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">THE 2–3 DAY REVISION ROUTE</text>
+  <text x="74" y="119" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="20">Three focused passes. Start with the essentials; open deeper notes only when stuck.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="72" y="166" width="370" height="238" rx="22" fill="#ffffff"/>
+    <rect x="72" y="166" width="370" height="12" rx="6" fill="#2f7f75"/>
+    <circle cx="117" cy="225" r="23" fill="#e4f4ef"/>
+    <text x="117" y="233" text-anchor="middle" fill="#21665e" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">1</text>
+    <text x="154" y="233" fill="#17324d" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="800">DAY 1</text>
+    <text x="105" y="289" fill="#2e475f" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Build the foundations</text>
+    <text x="105" y="328" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="18">Weeks 1–4</text>
+    <text x="105" y="362" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="17">NLP · language models · embeddings</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="470" y="166" width="370" height="238" rx="22" fill="#ffffff"/>
+    <rect x="470" y="166" width="370" height="12" rx="6" fill="#5577bd"/>
+    <circle cx="515" cy="225" r="23" fill="#eaf0ff"/>
+    <text x="515" y="233" text-anchor="middle" fill="#3c5d9e" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">2</text>
+    <text x="552" y="233" fill="#17324d" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="800">DAY 2</text>
+    <text x="503" y="289" fill="#2e475f" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Connect the LLM pieces</text>
+    <text x="503" y="328" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="18">Weeks 5–8</text>
+    <text x="503" y="362" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="17">RNNs · Transformers · prompting · RLHF</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="868" y="166" width="370" height="238" rx="22" fill="#ffffff"/>
+    <rect x="868" y="166" width="370" height="12" rx="6" fill="#d28b39"/>
+    <circle cx="913" cy="225" r="23" fill="#fff2df"/>
+    <text x="913" y="233" text-anchor="middle" fill="#9c6426" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">3</text>
+    <text x="950" y="233" fill="#17324d" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="800">DAY 3</text>
+    <text x="901" y="289" fill="#2e475f" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Finish + test yourself</text>
+    <text x="901" y="328" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="18">Weeks 9–12</text>
+    <text x="901" y="362" fill="#52677c" font-family="Inter,Arial,sans-serif" font-size="17">KGs · PEFT · temporal KGs · ethics</text>
+  </g>
+  <path d="M445 286h18m-7-8 8 8-8 8M843 286h18m-7-8 8 8-8 8" fill="none" stroke="#8ba0b5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="72" y="440" width="1166" height="105" rx="20" fill="url(#navy)"/>
+  <text x="108" y="484" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">REVISE</text>
+  <text x="108" y="516" fill="#dce8f3" font-family="Inter,Arial,sans-serif" font-size="16">1-page sheet</text>
+  <path d="M268 492h55m-9-8 9 8-9 8" stroke="#a9c2d9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="355" y="484" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">PRACTISE</text>
+  <text x="355" y="516" fill="#dce8f3" font-family="Inter,Arial,sans-serif" font-size="16">44 core + 7 optional questions</text>
+  <path d="M580 492h55m-9-8 9 8-9 8" stroke="#a9c2d9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="667" y="484" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">REPAIR</text>
+  <text x="667" y="516" fill="#dce8f3" font-family="Inter,Arial,sans-serif" font-size="16">Revisit weak topics only</text>
+
+  <rect x="1260" y="166" width="125" height="170" rx="20" fill="#ffffff" stroke="#d7e2ec"/>
+  <text x="1322" y="221" text-anchor="middle" fill="#17324d" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="900">85%</text>
+  <text x="1322" y="250" text-anchor="middle" fill="#64788b" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">SCORE</text>
+  <line x1="1288" y1="268" x2="1357" y2="268" stroke="#e2eaf1" stroke-width="2"/>
+  <text x="1322" y="307" text-anchor="middle" fill="#2f7f75" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="900">TOP 2%</text>
+  <text x="1322" y="328" text-anchor="middle" fill="#64788b" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">DISTINCTION</text>
+  <text x="72" y="581" fill="#6b7d8e" font-family="Inter,Arial,sans-serif" font-size="14">Personal result from the author's July–October 2026 NPTEL course session. Not a score guarantee.</text>
+</svg>
